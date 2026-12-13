@@ -32,6 +32,12 @@
   <a href="https://huggingface.co/omlab/VLX-Decide-1.0-27B">
     <img alt="Hugging Face 上的 VLX-Decide-1.0-27B" src="https://img.shields.io/badge/Hugging%20Face-VLX--Decide--1.0--27B-a15c07?style=flat-square&amp;logo=huggingface&amp;logoColor=white">
   </a>
+  <a href="https://modelscope.cn/models/Om_AI_Lab/VLX-Decide-1.0-2B">
+    <img alt="魔搭上的 VLX-Decide-1.0-2B" src="https://img.shields.io/badge/ModelScope-VLX--Decide--1.0--2B-624aff?style=flat-square">
+  </a>
+  <a href="https://modelscope.cn/models/Om_AI_Lab/VLX-Decide-1.0-27B">
+    <img alt="魔搭上的 VLX-Decide-1.0-27B" src="https://img.shields.io/badge/ModelScope-VLX--Decide--1.0--27B-624aff?style=flat-square">
+  </a>
   <a href="https://platform.om-ai.com">
     <img alt="VLX 平台" src="https://img.shields.io/badge/%F0%9F%9A%80%20VLX%20%E5%B9%B3%E5%8F%B0-om--ai.com-2563eb?style=flat-square">
   </a>
@@ -83,10 +89,10 @@
 
 ## 开源模型
 
-| 模型 | 参数量 | 输入 | Hugging Face | 状态 |
-| --- | ---: | --- | --- | --- |
-| VLX-Decide-1.0-2B | 2.21B | 文本、JSON、图像、视频 | [模型卡与下载](https://huggingface.co/omlab/VLX-Decide-1.0-2B) | 已发布 |
-| VLX-Decide-1.0-27B | 26.09B | 文本、JSON、图像、视频 | [模型卡与下载](https://huggingface.co/omlab/VLX-Decide-1.0-27B) | 已发布 |
+| 模型 | 参数量 | 输入 | Hugging Face | 魔搭 ModelScope | 状态 |
+| --- | ---: | --- | --- | --- | --- |
+| VLX-Decide-1.0-2B | 2.21B | 文本、JSON、图像、视频 | [模型卡与下载](https://huggingface.co/omlab/VLX-Decide-1.0-2B) | [模型卡与下载](https://modelscope.cn/models/Om_AI_Lab/VLX-Decide-1.0-2B) | 已发布 |
+| VLX-Decide-1.0-27B | 26.09B | 文本、JSON、图像、视频 | [模型卡与下载](https://huggingface.co/omlab/VLX-Decide-1.0-27B) | [模型卡与下载](https://modelscope.cn/models/Om_AI_Lab/VLX-Decide-1.0-27B) | 已发布 |
 
 <a name="quickstart"></a>
 

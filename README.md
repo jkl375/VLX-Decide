@@ -32,6 +32,12 @@
   <a href="https://huggingface.co/omlab/VLX-Decide-1.0-27B">
     <img alt="VLX-Decide-1.0-27B on Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-VLX--Decide--1.0--27B-a15c07?style=flat-square&amp;logo=huggingface&amp;logoColor=white">
   </a>
+  <a href="https://modelscope.cn/models/Om_AI_Lab/VLX-Decide-1.0-2B">
+    <img alt="VLX-Decide-1.0-2B on ModelScope" src="https://img.shields.io/badge/ModelScope-VLX--Decide--1.0--2B-624aff?style=flat-square">
+  </a>
+  <a href="https://modelscope.cn/models/Om_AI_Lab/VLX-Decide-1.0-27B">
+    <img alt="VLX-Decide-1.0-27B on ModelScope" src="https://img.shields.io/badge/ModelScope-VLX--Decide--1.0--27B-624aff?style=flat-square">
+  </a>
   <a href="https://platform.om-ai.com">
     <img alt="VLX Platform" src="https://img.shields.io/badge/%F0%9F%9A%80%20VLX%20Platform-om--ai.com-2563eb?style=flat-square">
   </a>
@@ -83,10 +89,10 @@ Each candidate retains a stable identifier linked back to its original text, bou
 
 ## Open-Source Models
 
-| Model | Parameters | Inputs | Hugging Face | Status |
-| --- | ---: | --- | --- | --- |
-| VLX-Decide-1.0-2B | 2.21B | Text, JSON, images, video | [Model card and download](https://huggingface.co/omlab/VLX-Decide-1.0-2B) | Released |
-| VLX-Decide-1.0-27B | 26.09B | Text, JSON, images, video | [Model card and download](https://huggingface.co/omlab/VLX-Decide-1.0-27B) | Released |
+| Model | Parameters | Inputs | Hugging Face | ModelScope | Status |
+| --- | ---: | --- | --- | --- | --- |
+| VLX-Decide-1.0-2B | 2.21B | Text, JSON, images, video | [Model card and download](https://huggingface.co/omlab/VLX-Decide-1.0-2B) | [Model card and download](https://modelscope.cn/models/Om_AI_Lab/VLX-Decide-1.0-2B) | Released |
+| VLX-Decide-1.0-27B | 26.09B | Text, JSON, images, video | [Model card and download](https://huggingface.co/omlab/VLX-Decide-1.0-27B) | [Model card and download](https://modelscope.cn/models/Om_AI_Lab/VLX-Decide-1.0-27B) | Released |
 
 <a name="quickstart"></a>
 
