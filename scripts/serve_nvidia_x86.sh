@@ -13,7 +13,7 @@
 #   VLX_HOST       bind address (default: 0.0.0.0 so the port can be published)
 #   VLX_PORT       bind port (default: 8000)
 #   VLX_NAME       model label returned in responses
-#   VLX_ATTN_IMPL  sdpa (default) or flash_attention_2
+#   VLX_ATTN_IMPL  flash_attention_2 (default) or sdpa
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"

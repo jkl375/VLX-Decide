@@ -21,7 +21,9 @@ python -m pip install -r requirements.txt
 
 ### 注意力后端
 
-语言与视觉塔默认使用 PyTorch SDPA。在已安装 `flash_attn` 的环境中（NVIDIA Docker 镜像自带 FlashAttention 2），可设置 `VLX_ATTN_IMPL=flash_attention_2`，或给 `from_pretrained` 传 `attn_implementation="flash_attention_2"`，让非因果全注意力层改用 FlashAttention-2。在单张 A100-PCIE-40GB 上，512 token 的纯文本决策从约 66 ms 降到 59 ms（进程内 `decide()` 计时，8 次）；同一请求的概率最大变化为 0.006。SDPA 仍是默认值（已验证的参考路径），可按部署需要开启 FlashAttention-2。
+语言与视觉塔默认使用 FlashAttention-2（`flash_attention_2`）。NVIDIA Docker 镜像已包含 `flash_attn`。缺少该依赖时，默认加载模型会报错。如需使用 PyTorch SDPA，可设置 `VLX_ATTN_IMPL=sdpa`，或给 `from_pretrained` 传入 `attn_implementation="sdpa"`。
+
+在单张 A100-PCIE-40GB 上，512 token 的纯文本决策使用 FlashAttention-2 耗时约 59 ms，使用 SDPA 耗时约 66 ms（进程内 `decide()` 计时，8 次）。同一请求的概率最大差异为 0.006。
 
 ## 加载模型
 

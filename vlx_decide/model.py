@@ -67,16 +67,16 @@ def base_of(source: Source) -> tuple[str, str | None]:
     return source.repo_id, source.revision
 
 
-ATTENTION_IMPLEMENTATIONS = ("sdpa", "flash_attention_2")
+DEFAULT_ATTENTION_IMPLEMENTATION = "flash_attention_2"
+ATTENTION_IMPLEMENTATIONS = (DEFAULT_ATTENTION_IMPLEMENTATION, "sdpa")
 
 
 def resolve_attention_implementation(name: str | None = None) -> str:
-    """Attention backend for the language and vision towers: ``sdpa`` (default) or ``flash_attention_2``.
+    """Choose the attention backend for the language and vision towers.
 
-    An explicit argument wins over the ``VLX_ATTN_IMPL`` environment variable. FlashAttention-2 is
-    only used when its package is importable; the default keeps the previously validated SDPA path.
+    An explicit argument overrides ``VLX_ATTN_IMPL``, which overrides the FlashAttention-2 default.
     """
-    implementation = (name or os.environ.get("VLX_ATTN_IMPL") or "sdpa").strip()
+    implementation = (name or os.environ.get("VLX_ATTN_IMPL") or DEFAULT_ATTENTION_IMPLEMENTATION).strip()
     if implementation not in ATTENTION_IMPLEMENTATIONS:
         raise ValueError(
             f"unknown attention implementation {implementation!r} "
@@ -363,7 +363,7 @@ def register_chunked_sdpa(chunk: int = 1024) -> str:
 
 
 def load_backbone(source: Source, device: str | torch.device = "cpu", dtype=torch.bfloat16,
-                  attn_implementation: str = "sdpa"):
+                  attn_implementation: str = DEFAULT_ATTENTION_IMPLEMENTATION):
     """The ``Qwen3_5Model`` of a base checkpoint or code-readout-format package."""
     from transformers.models.qwen3_5.configuration_qwen3_5 import Qwen3_5Config
     from transformers.models.qwen3_5.modeling_qwen3_5 import Qwen3_5Model
